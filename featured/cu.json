@@ -114,5 +114,21 @@
   {
     "name": "Cadena Roja",
     "url": "https://stream.cadenaroja.com/radio.mp3"
+  },
+  {
+    "name": "AFN 360 Guantanamo Bay",
+    "url": "http://29339.live.streamtheworld.com/AFNE_GMO_SC"
+  },
+  {
+    "name": "Radio Campesina Cubana",
+    "url": "https://radiocampesinacubana.stream.laut.fm/radiocampesinacubana?uuid=d3b4c487-4315-d580-0c06-5c4da55102eb&t302=2026-11-27_07-53-05"
+  },
+  {
+    "name": "Radio Habana Cuba 102.5 MHz",
+    "url": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/McW3fLhs"
+  },
+  {
+    "name": "CMBF – Radio Musical Nacional",
+    "url": "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/Nbtz7HT3"
   }
 ]

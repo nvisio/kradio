@@ -194,5 +194,9 @@
   {
     "name": "Radio Equinoxe",
     "url": "https://s6.citrus3.com/stream/radioequinoxe"
+  },
+  {
+    "name": "Radio Balafon",
+    "url": "https://broadcasting-channels.com:9043/listen.mp3"
   }
 ]
