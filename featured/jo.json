@@ -114,5 +114,9 @@
   {
     "name": "Play 99.5 FM",
     "url": "https://play995.radioca.st//stream"
+  },
+  {
+    "name": "Radio Al-Balad 92.5 راديو البلد",
+    "url": "http://s3.voscast.com:8964/stream"
   }
 ]
