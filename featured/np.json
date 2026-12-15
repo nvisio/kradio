@@ -114,5 +114,89 @@
   {
     "name": "Butwal FM",
     "url": "https://streaming.softnep.net:10994/;stream.nsv"
+  },
+  {
+    "name": "Radio Nepal",
+    "url": "https://stream1.radionepal.gov.np/live/"
+  },
+  {
+    "name": "Radio Annapurna Nepal",
+    "url": "https://www.hamropatro.com/api/radio/stream/34"
+  },
+  {
+    "name": "Makalu FM",
+    "url": "https://www.hamropatro.com/api/radio/stream/318"
+  },
+  {
+    "name": "Nepali Online Radio",
+    "url": "https://www.hamropatro.com/api/radio/stream/1754975892132"
+  },
+  {
+    "name": "Red FM",
+    "url": "https://www.hamropatro.com/api/radio/stream/5070153408577536"
+  },
+  {
+    "name": "Radio Olive Nepal",
+    "url": "https://www.hamropatro.com/api/radio/stream/6280161257324544"
+  },
+  {
+    "name": "Radio City",
+    "url": "https://www.hamropatro.com/api/radio/stream/192"
+  },
+  {
+    "name": "Good News FM",
+    "url": "https://www.hamropatro.com/api/radio/stream/5098435466231808"
+  },
+  {
+    "name": "Radio Kathmandu",
+    "url": "https://www.hamropatro.com/api/radio/stream/592"
+  },
+  {
+    "name": "Radio Jhapa",
+    "url": "https://www.hamropatro.com/api/radio/stream/612"
+  },
+  {
+    "name": "Music Maithili",
+    "url": "https://www.hamropatro.com/api/radio/stream/1754975476345"
+  },
+  {
+    "name": "Image News",
+    "url": "https://www.hamropatro.com/api/radio/stream/439"
+  },
+  {
+    "name": "Bhorukawa FM",
+    "url": "https://www.hamropatro.com/api/radio/stream/5638075348680704"
+  },
+  {
+    "name": "Radio Comedy Champion",
+    "url": "https://www.hamropatro.com/api/radio/stream/5694556735537152"
+  },
+  {
+    "name": "Rajbanshi Online Radio",
+    "url": "https://www.hamropatro.com/api/radio/stream/5089000765259776"
+  },
+  {
+    "name": "Radio Suseli",
+    "url": "https://www.hamropatro.com/api/radio/stream/5637666806693888"
+  },
+  {
+    "name": "Nagarik FM (107.5 MHz)",
+    "url": "https://www.hamropatro.com/api/radio/stream/5723814438633472"
+  },
+  {
+    "name": "Nsanchar Online Radio",
+    "url": "https://www.hamropatro.com/api/radio/stream/5729629102931968"
+  },
+  {
+    "name": "Sky FM",
+    "url": "https://www.hamropatro.com/api/radio/stream/118"
+  },
+  {
+    "name": "Radio Gaatha",
+    "url": "https://www.hamropatro.com/api/radio/stream/1754975331580"
+  },
+  {
+    "name": "Hetauda Online Radio",
+    "url": "https://www.hamropatro.com/api/radio/stream/1755667163178"
   }
 ]

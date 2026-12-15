@@ -166,5 +166,13 @@
   {
     "name": "Energy FM 102.2 Almaty",
     "url": "http://89.219.34.117:8008/NEWENERGY"
+  },
+  {
+    "name": "Radio 90 Eurodance",
+    "url": "https://myradio24.org/5967"
+  },
+  {
+    "name": "Green Dance Kazachstan",
+    "url": "https://listen.radio-greendance.su/listen/green_dance/green_dance"
   }
 ]
