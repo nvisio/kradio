@@ -166,5 +166,37 @@
   {
     "name": "Energy FM 102.2 Almaty",
     "url": "http://89.219.34.117:8008/NEWENERGY"
+  },
+  {
+    "name": "Radio 90 Eurodance",
+    "url": "https://myradio24.org/5967"
+  },
+  {
+    "name": "Русское Радио Азия",
+    "url": "https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3"
+  },
+  {
+    "name": "Радио Дача",
+    "url": "https://stream.gakku.kz:8443/dacha"
+  },
+  {
+    "name": "Радио ТМК",
+    "url": "https://listen.myrh.ru/radiotmk"
+  },
+  {
+    "name": "Той Думан",
+    "url": "https://stream.gakku.kz:8443/live.mp3"
+  },
+  {
+    "name": "Love Radio",
+    "url": "https://stream.gakku.kz:8443/love128.mp3"
+  },
+  {
+    "name": "Radio Lux FM",
+    "url": "https://icecast.luxfm.kz/luxfm"
+  },
+  {
+    "name": "Synthwave Club",
+    "url": "https://stream.zeno.fm/hutw7c7q9c0uv"
   }
 ]

@@ -114,5 +114,41 @@
   {
     "name": "Cadena Roja",
     "url": "https://stream.cadenaroja.com/radio.mp3"
+  },
+  {
+    "name": "Radio Habana Cuba 102.5 MHz",
+    "url": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/McW3fLhs"
+  },
+  {
+    "name": "Radio Campesina Cubana",
+    "url": "https://stream.laut.fm/radiocampesinacubana"
+  },
+  {
+    "name": "AFN 360 Guantanamo Bay",
+    "url": "http://22653.live.streamtheworld.com/AFNE_GMO_SC"
+  },
+  {
+    "name": "Radio Cristiana Cuba",
+    "url": "https://stream.zeno.fm/f2fzx88xcfhvv"
+  },
+  {
+    "name": "Antenna Web Havana",
+    "url": "https://cuba.radioantennaweb.com/havana"
+  },
+  {
+    "name": "Holguín en vivo",
+    "url": "https://stream1.svrdedicado.org/8334/stream"
+  },
+  {
+    "name": "CMBF – Radio Musical Nacional",
+    "url": "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/Nbtz7HT3"
+  },
+  {
+    "name": "LATAM Radio Online",
+    "url": "https://latamradioonline.duckdns.org/listen/latam_radio_online/radio.mp3"
+  },
+  {
+    "name": "Radio rdmg line",
+    "url": "https://stream1.svrdedicado.org:7175/"
   }
 ]

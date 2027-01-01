@@ -194,5 +194,9 @@
   {
     "name": "Radio Equinoxe",
     "url": "https://s6.citrus3.com/stream/radioequinoxe"
+  },
+  {
+    "name": "CRTV 237 Webradio",
+    "url": "https://237webradio.ice.infomaniak.ch/crtv237webradio-128.aac"
   }
 ]

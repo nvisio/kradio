@@ -78,5 +78,105 @@
   {
     "name": "Radio dardimandi",
     "url": "https://nue01-edge01.itdc.ge/fm-dardimandi-97.1/index.m3u8"
+  },
+  {
+    "name": "რადიო ქართული",
+    "url": "http://213.238.180.199:8010/kartuliradio"
+  },
+  {
+    "name": "Vikentis Radio",
+    "url": "https://servidor33-3.brlogic.com:7210/live"
+  },
+  {
+    "name": "Soothing jazz",
+    "url": "http://213.238.180.199:8020/soothingjazz"
+  },
+  {
+    "name": "Radio Tbilisi FM 93.5 / რადიო თბილისი",
+    "url": "http://stream.iis.ge:8000/radiotbilisi.mp3"
+  },
+  {
+    "name": "adio Hereti FM 102.8 / რადიო ჰერეთი",
+    "url": "http://stream.iis.ge:8000/hereti.mp3"
+  },
+  {
+    "name": "Radio Citrus FM 97.3 / რადიო ციტრუსი",
+    "url": "http://stream.iis.ge:8000/CitrusFm.mp3"
+  },
+  {
+    "name": "Relax Web Radio",
+    "url": "http://stream.iis.ge:8000/relax.mp3"
+  },
+  {
+    "name": "WUGA",
+    "url": "https://wuga-ice.streamguys1.com/live-mp3"
+  },
+  {
+    "name": "Radio24.ge",
+    "url": "https://usa14.fastcast4u.com/proxy/multimediaradio?mp=/1"
+  },
+  {
+    "name": "Radio Old City 107.9",
+    "url": "http://iis.ge:8000/radiodk.mp3"
+  },
+  {
+    "name": "Mtverifm Radio",
+    "url": "https://mtverifmradio.stream.laut.fm/mtverifmradio"
+  },
+  {
+    "name": "რადიო მაესტრო (Radio Maestro)",
+    "url": "http://62.212.34.4:8000/live"
+  },
+  {
+    "name": "Radio Punjab",
+    "url": "https://stream.zeno.fm/c30rk1318s5tv"
+  },
+  {
+    "name": "SIO - Air",
+    "url": "https://stream.sioaudio.com/air"
+  },
+  {
+    "name": "SIO - Air (AAC Hi-Fi)",
+    "url": "https://stream.sioaudio.com/air.aac"
+  },
+  {
+    "name": "SIO - Sensuality",
+    "url": "https://stream.sioaudio.com/sensuality"
+  },
+  {
+    "name": "SIO - Sensuality (AAC Hi-Fi)",
+    "url": "https://stream.sioaudio.com/sensuality.aac"
+  },
+  {
+    "name": "SIO - Dream",
+    "url": "https://stream.sioaudio.com/dream"
+  },
+  {
+    "name": "SIO - Dream (AAC Hi-Fi)",
+    "url": "https://stream.sioaudio.com/dream.aac"
+  },
+  {
+    "name": "SIO - Late Night",
+    "url": "https://stream.sioaudio.com/latenight"
+  },
+  {
+    "name": "SIO - Late Night (AAC Hi-Fi)",
+    "url": "https://stream.sioaudio.com/latenight.aac"
+  },
+  {
+    "name": "South 93.5",
+    "url": "https://ais-sa1.streamon.fm/7081_24k.aac"
+  },
+  {
+    "name": "WRUU 107.5 FM",
+    "url": "https://listen.wruu.org/stream"
+  },
+  {
+    "name": "KSPX Sparkx Radio Network",
+    "url": "https://stream.zeno.fm/ydlthtqj9fkvv"
+  },
+  {
+    "name": "Radio NOR 100.1",
+    "url": "http://iis.ge:8000/nor.mp3"
   }
 ]

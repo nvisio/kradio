@@ -194,5 +194,9 @@
   {
     "name": "1.FM - Rock Classics Radio",
     "url": "http://strm112.1.fm/rockclassics_mobile_mp3"
+  },
+  {
+    "name": "Radio Swiss Jazz (AAC 192)",
+    "url": "https://stream.srg-ssr.ch/srgssr/rsj/aac/192"
   }
 ]
