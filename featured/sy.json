@@ -114,5 +114,49 @@
   {
     "name": "عبد الله سراج الدين",
     "url": "https://stream.zeno.fm/sq7ntk6zlaquv"
+  },
+  {
+    "name": "Middle East Agape Radio - صوت المحبة الشرق الأوسط",
+    "url": "https://stream.zeno.fm/sb6wmu58938uv"
+  },
+  {
+    "name": "Arabesque FM – أرابيسك إف إم",
+    "url": "https://c.fm.sy/arabesque"
+  },
+  {
+    "name": "Halab FM حلب",
+    "url": "https://a13.asurahosting.com/listen/halab_fm/radio.mp3"
+  },
+  {
+    "name": "Ninar FM – نينار إف إم",
+    "url": "http://ninarfm.grtvstream.com:8896/;stream.mp3"
+  },
+  {
+    "name": "Version FM – فيرجن إف إم",
+    "url": "https://versionfm.com/live/stream"
+  },
+  {
+    "name": "Nojoom FM – نجوم إف إم سوريا",
+    "url": "http://185.105.4.53:4423/stream"
+  },
+  {
+    "name": "Radio Sada – راديو صدى",
+    "url": "https://eu10.fastcast4u.com:14580/;stream.mp3"
+  },
+  {
+    "name": "Rozana FM",
+    "url": "https://stream.radio.co/sea7ed1c60/listen"
+  },
+  {
+    "name": "EmaarFM",
+    "url": "https://stream.zeno.fm/4luag56o066uv"
+  },
+  {
+    "name": "Dirbesiye FM",
+    "url": "https://dirbesiyefm-rojavaradio.radioca.st/stream/;"
+  },
+  {
+    "name": "Vetrof FM",
+    "url": "https://vetroffm.stream.laut.fm/vetroffm"
   }
 ]
