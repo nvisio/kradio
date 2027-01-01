@@ -1,19 +1,19 @@
 [
   {
     "name": "SRF 3",
-    "url": "https://stream.srg-ssr.ch/m/drs3/mp3_128"
+    "url": "https://stream.srg-ssr.ch/srgssr/srf3/mp3/128"
   },
   {
     "name": "SRF 1",
-    "url": "https://stream.srg-ssr.ch/m/regi_bs_bl/mp3_128?.mp3"
+    "url": "https://stream.srg-ssr.ch/srgssr/regi_bs_bl/mp3/128"
   },
   {
     "name": "RTS La Première",
-    "url": "https://stream.srg-ssr.ch/m/la-1ere/mp3_128"
+    "url": "https://stream.srg-ssr.ch/srgssr/la-1ere/mp3/128"
   },
   {
     "name": "Radio Swiss Pop",
-    "url": "https://stream.srg-ssr.ch/m/rsp/mp3_128"
+    "url": "https://stream.srg-ssr.ch/srgssr/rsp/mp3/128"
   },
   {
     "name": "Energy Zürich",
@@ -21,15 +21,15 @@
   },
   {
     "name": "Couleur3",
-    "url": "https://stream.srg-ssr.ch/m/couleur3/mp3_128"
+    "url": "https://stream.srg-ssr.ch/srgssr/couleur3/mp3/128"
   },
   {
     "name": "RSI Radio Rete Uno",
-    "url": "https://stream.srg-ssr.ch/m/reteuno/mp3_128"
+    "url": "https://stream.srg-ssr.ch/srgssr/reteuno/mp3/128"
   },
   {
     "name": "SRF 2",
-    "url": "https://stream.srg-ssr.ch/m/drs2/mp3_128?.mp3"
+    "url": "https://stream.srg-ssr.ch/srgssr/srf2/mp3/128"
   },
   {
     "name": "SRF 4 News",
@@ -41,7 +41,7 @@
   },
   {
     "name": "Radio Swiss Jazz",
-    "url": "https://stream.srg-ssr.ch/m/rsj/mp3_128"
+    "url": "https://stream.srg-ssr.ch/srgssr/rsj/mp3/128"
   },
   {
     "name": "1.FM - Classic Rock Replay Radio",
@@ -89,7 +89,7 @@
   },
   {
     "name": "Radio Suisse Classique",
-    "url": "https://stream.srg-ssr.ch/m/rsc_fr/mp3_128?.mp3"
+    "url": "https://stream.srg-ssr.ch/srgssr/rsc_fr/mp3/128"
   },
   {
     "name": "Public Domain Radio - Jazz, Swing",
@@ -101,7 +101,7 @@
   },
   {
     "name": "Radio Svizzera Classica",
-    "url": "https://stream.srg-ssr.ch/m/rsc_it/mp3_128?.mp3"
+    "url": "https://stream.srg-ssr.ch/srgssr/rsc_it/mp3/128"
   },
   {
     "name": "80s Forever Radio",
@@ -160,10 +160,6 @@
     "url": "https://radio4tng.ice.infomaniak.ch/radio4tng-live-web.mp3"
   },
   {
-    "name": "Radio Swiss Jazz",
-    "url": "http://stream.srg-ssr.ch/m/rsj/mp3_128"
-  },
-  {
     "name": "1.FM - Amsterdam Trance Radio",
     "url": "http://strm112.1.fm/atr_mobile_mp3"
   },
@@ -193,7 +189,7 @@
   },
   {
     "name": "Radio Swiss Classic German",
-    "url": "http://stream.srg-ssr.ch/m/rsc_de/mp3_128"
+    "url": "https://stream.srg-ssr.ch/srgssr/rsc_de/mp3/128"
   },
   {
     "name": "1.FM - Rock Classics Radio",
